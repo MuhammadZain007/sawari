@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized gold map location pin symbolizing Pakistan travel and taxi rides -->
+    <path
+        android:fillColor="#E5C158"
+        android:pathData="M54,18 C40.2,18 29,29.2 29,43 C29,58.8 54,88 54,88 C54,88 79,58.8 79,43 C79,29.2 67.8,18 54,18 Z M54,54 C47.9,54 43,49.1 43,43 C43,36.9 47.9,32 54,32 C60.1,32 65,36.9 65,43 C65,49.1 60.1,54 54,54 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,35 C49.6,35 46,38.6 46,43 C46,47.4 49.6,51 54,51 C58.4,51 62,47.4 62,43 C62,38.6 58.4,35 54,35 Z" />
+</vector>
